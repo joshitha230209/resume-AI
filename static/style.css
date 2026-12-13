@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+:root { --navy:#10234b; --teal:#19b6a5; --mint:#79e2d0; --ink:#202a3a; --muted:#788293; --pale:#f2f5fb; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; font-family:Inter,Arial,sans-serif; color:var(--ink); background:var(--pale); }
+.hero { min-height:670px; color:#fff; background:linear-gradient(112deg,#101d40 0%,#1d4779 56%,#287f98 100%); }
+.nav { max-width:1120px; margin:auto; padding:34px 28px; display:flex; align-items:center; justify-content:space-between; }
+.brand { color:#fff; text-decoration:none; font-family:'Barlow Condensed',sans-serif; font-size:32px; font-weight:800; letter-spacing:-.5px; }
+.nav-link { color:#fff; text-decoration:none; font-family:'Barlow Condensed',sans-serif; font-size:19px; }
+.hero-content { max-width:1120px; margin:92px auto 0; padding:0 28px 80px; }
+.eyebrow { color:var(--mint); font-size:12px; font-weight:700; letter-spacing:2px; margin:0 0 22px; }
+.hero h1 { font-family:'Barlow Condensed',sans-serif; font-size:clamp(58px,8vw,86px); line-height:.98; letter-spacing:-1px; margin:0 0 26px; font-weight:700; }
+.hero h1 span { color:var(--mint); }
+.hero-copy { max-width:440px; font-size:15px; line-height:1.9; color:#e0e9f5; margin:0 0 28px; }
+.primary-button,.analyze-button { display:inline-block; border:0; border-radius:8px; background:var(--teal); color:white; padding:17px 22px; text-decoration:none; font-weight:700; font-size:14px; cursor:pointer; transition:background .2s,transform .2s; }
+.primary-button:hover,.analyze-button:hover { background:#109d90; transform:translateY(-1px); }
+.main-area { padding:48px 20px 28px; }
+.intro { text-align:center; margin:0 auto 26px; }
+.intro h2,.how-section h2 { font-size:22px; margin:0 0 12px; }
+.intro p { color:var(--muted); font-size:13px; margin:0; }
+.analyzer-card,.results-card { width:min(100%,680px); margin:0 auto 28px; background:white; border-radius:13px; padding:28px 30px; box-shadow:0 10px 35px rgba(28,48,80,.08); }
+label { display:block; font-size:13px; font-weight:700; margin:3px 0 10px; }
+input[type=file] { width:100%; padding:10px; border:1px solid #dfe5ed; border-radius:6px; background:#fbfcfe; font-family:inherit; font-size:12px; margin-bottom:8px; }
+small { display:block; color:#8993a1; font-size:11px; margin:0 0 22px; }
+textarea { width:100%; min-height:138px; resize:vertical; padding:13px; border:1px solid #dfe5ed; border-radius:7px; background:#fbfcfe; font-family:inherit; font-size:13px; line-height:1.5; margin:0 0 18px; outline:none; }
+textarea:focus,input:focus { border-color:#45bfb2; box-shadow:0 0 0 3px rgba(25,182,165,.1); }
+.analyze-button { width:100%; padding:15px; margin-top:0; }
+.error-message { color:#bd3b48; font-size:12px; margin:12px 0 0; }
+.hidden { display:none; }
+.results-card h2 { font-size:21px; margin:0 0 18px; }
+.score-panel { display:flex; align-items:center; gap:14px; background:#e7f8f4; color:#167b70; border-radius:9px; padding:18px; margin-bottom:18px; }
+.score-panel strong { font-size:28px; }
+.score-panel span { font-size:13px; }
+.skill-columns { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.skill-panel { background:#f5f8fc; border-radius:8px; padding:16px; min-height:115px; }
+.skill-panel h3,.suggestion-title { font-size:14px; margin:3px 0 13px; }
+ul { padding-left:20px; margin:0; }
+li { font-size:12px; line-height:1.8; color:#667181; }
+.suggestion-title { margin-top:20px; }
+.suggestions li { margin-bottom:4px; }
+.note { color:#8a93a1; font-size:11px; line-height:1.6; margin:15px 0 0; }
+.how-section { width:min(100%,920px); margin:38px auto 0; text-align:center; }
+.how-section h2 { margin-bottom:24px; }
+.steps { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; text-align:left; }
+.step-card { background:#fff; border-radius:10px; padding:22px; min-height:150px; box-shadow:0 6px 22px rgba(28,48,80,.04); }
+.step-card span { color:#1aa99a; font-weight:700; font-size:12px; }
+.step-card h3 { font-size:14px; margin:16px 0 10px; }
+.step-card p { color:#87909e; font-size:12px; line-height:1.7; margin:0; }
+footer { text-align:center; color:#9aa3b0; font-size:11px; padding:42px 0 10px; }
+@media(max-width:600px) {
+  .hero { min-height:600px; }
+  .nav { padding:25px 22px; }
+  .hero-content { margin-top:92px; padding:0 22px 70px; }
+  .analyzer-card,.results-card { padding:22px 18px; }
+  .skill-columns,.steps { grid-template-columns:1fr; }
+  .main-area { padding-left:14px; padding-right:14px; }
+}

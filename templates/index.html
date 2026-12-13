@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ResumeIQ | Smart Career Tool</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="hero" id="home">
+    <nav class="nav">
+      <a class="brand" href="#home">ResumeIQ</a>
+      <a class="nav-link" href="#analyzer">Analyze Resume</a>
+    </nav>
+    <div class="hero-content">
+      <p class="eyebrow">SMART CAREER TOOL</p>
+      <h1>Make your resume<br><span>stand out.</span></h1>
+      <p class="hero-copy">Compare your resume with a job description, identify relevant skills, and get practical suggestions.</p>
+      <a class="primary-button" href="#analyzer">Get Started</a>
+    </div>
+  </header>
+
+  <main class="main-area" id="analyzer">
+    <section class="intro">
+      <h2>Resume Analyzer</h2>
+      <p>Upload a text resume or paste its content, then enter the job description.</p>
+    </section>
+
+    <section class="analyzer-card">
+      <form id="analyze-form">
+        <label for="resume-file">Upload resume (.txt)</label>
+        <input id="resume-file" name="resume_file" type="file" accept=".txt,text/plain">
+        <small>This version reads TXT files in your browser and sends the text to your local Python server.</small>
+
+        <label for="resume-text">Or paste your resume text</label>
+        <textarea id="resume-text" name="resume_text" placeholder="Paste your resume here..."></textarea>
+
+        <label for="job-description">Job description</label>
+        <textarea id="job-description" name="job_description" placeholder="Paste the job description here..."></textarea>
+
+        <button class="analyze-button" type="submit" id="submit-button">Analyze Resume</button>
+        <p class="error-message" id="error-message" role="alert"></p>
+      </form>
+    </section>
+
+    <section class="results-card hidden" id="results" aria-live="polite">
+      <h2>Analysis Results</h2>
+      <div class="score-panel">
+        <strong id="score">0%</strong>
+        <span id="score-caption">Skill match score</span>
+      </div>
+      <div class="skill-columns">
+        <div class="skill-panel">
+          <h3>Matched skills</h3>
+          <ul id="matched-list"><li>No matching skills detected.</li></ul>
+        </div>
+        <div class="skill-panel">
+          <h3>Skills to consider adding</h3>
+          <ul id="missing-list"><li>No missing skills detected.</li></ul>
+        </div>
+      </div>
+      <h3 class="suggestion-title">Suggestions</h3>
+      <ul class="suggestions" id="suggestion-list"></ul>
+      <p class="note" id="result-note"></p>
+    </section>
+
+    <section class="how-section">
+      <h2>How it works</h2>
+      <div class="steps">
+        <article class="step-card"><span>01</span><h3>Add your resume</h3><p>Upload a TXT file or paste your resume content.</p></article>
+        <article class="step-card"><span>02</span><h3>Add a job description</h3><p>Paste the requirements for the role.</p></article>
+        <article class="step-card"><span>03</span><h3>Review results</h3><p>Check matching skills and improvement suggestions.</p></article>
+      </div>
+    </section>
+    <footer>ResumeIQ · A student project for resume skill matching</footer>
+  </main>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
